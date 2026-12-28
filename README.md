@@ -4,11 +4,13 @@ Animations on a 16×16 WS2812B LED matrix, driven by an ESP32. The ESP32 also ru
 
 ## Animations
 
-| Name | Description | Preview |
-| --- | --- | --- |
-| Fire | A fire image that sways and flickers, with rising sparks | _GIF coming soon_ <!-- ![Fire](docs/fire.gif) --> |
-| Pulse | A circle that grows and shrinks | _GIF coming soon_ <!-- ![Pulse](docs/pulse.gif) --> |
-| Rain | Falling blue drops with fading trails | _GIF coming soon_ <!-- ![Rain](docs/rain.gif) --> |
+- **Fire**: a fire image that sways and flickers, with rising sparks
+- **Pulse**: a circle that grows and shrinks
+- **Rain**: falling blue drops with fading trails
+
+| Fire | Rain |
+| :---: | :---: |
+| <img src="docs/ex1.gif" alt="Fire animation on the LED matrix" width="280"> | <img src="docs/ex2.gif" alt="Rain animation on the LED matrix" width="280"> |
 
 ## What you need
 

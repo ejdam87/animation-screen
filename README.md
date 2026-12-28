@@ -26,10 +26,7 @@ Animations on a 16×16 WS2812B LED matrix, driven by an ESP32. The ESP32 also ru
 - [FastLED](https://github.com/FastLED/FastLED) library
 - Optional, only for regenerating the fire image: Python 3 with [Pillow](https://pypi.org/project/pillow/)
 
-## Circuit
-
-_Schematic coming soon_
-<!-- ![Circuit schematic](docs/schematic.png) -->
+## Wiring
 
 | Matrix | Connects to |
 | --- | --- |
